@@ -42,8 +42,8 @@ flowchart LR
 | `code/apigw.tf` | Creates the REST API, `/friendly` endpoint, Lambda integration, deployment, and API output |
 | `code/python/rekognition.py` | Lambda handler that analyzes the submitted image |
 | `code/interact.py` | Local command-line client used to test the deployed API |
-| `code/goodphoto.jpeg` | Sample image expected to pass the analyzer |
-| `code/badphoto.png` | Sample image expected to fail the analyzer |
+| `code/goodphoto.JPG` | Sample image expected to pass the analyzer |
+| `code/badphoto.jpeg` | Sample image expected to fail the analyzer |
 
 ## Deploy
 
@@ -67,8 +67,8 @@ pip install requests
 Then send a sample image to the API:
 
 ```powershell
-python interact.py <api_endpoint> goodphoto.jpeg
-python interact.py <api_endpoint> badphoto.png
+python interact.py <api_endpoint> goodphoto.JPG
+python interact.py <api_endpoint> badphoto.jpeg
 ```
 
 Example result:
